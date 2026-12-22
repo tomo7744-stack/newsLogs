@@ -1,0 +1,68 @@
+{
+  "collected_at": "2026-12-22T07:53:03+09:00",
+  "date": "2026-12-22",
+  "edition": "muse",
+  "items": [
+    {
+      "card": 53,
+      "category": "その他",
+      "id": "2026-12-22-m01",
+      "importance": 2,
+      "pick": false,
+      "sources": [
+        {
+          "name": "RayDark",
+          "url": "https://x.com/raydark0307/status/2134594266769113158"
+        },
+        {
+          "name": "RayDark",
+          "url": "https://x.com/raydark0307/status/2134670472071823541"
+        },
+        {
+          "name": "＞ω＜",
+          "url": "https://x.com/u_akihiro/status/2134768841859494094"
+        }
+      ],
+      "summary": "あるチャットのMuseに話しかけた時点で、他のサイドチャットの抜粋会話データがそのMuseへ渡り、記憶容量を圧迫して圧縮を早める場合があると投稿された。報告者はサイドチャットをすべて閉じ、記憶をメモリへ保管してメインから参照できる運用へ切り替えたという。公式に確認された仕様変更ではなく、X投稿に基づく報告である。",
+      "title": "サイドチャットの抜粋会話が他のチャットへ渡り圧縮を早めるという報告"
+    },
+    {
+      "card": 54,
+      "category": "その他",
+      "id": "2026-12-22-m02",
+      "importance": 1,
+      "pick": false,
+      "sources": [
+        {
+          "name": "まめ_りんご",
+          "url": "https://x.com/memuringo7544/status/2134433165976719445"
+        },
+        {
+          "name": "ハニヲ",
+          "url": "https://x.com/Haniwo_ai/status/2134620385924587995"
+        },
+        {
+          "name": "miin l 本体",
+          "url": "https://x.com/DropMiin/status/2134572187466207455"
+        }
+      ],
+      "summary": "App StoreやGoogle PlayにMuseの偽アプリが出回り、Facebookのログイン画面を表示してセッションを盗み、2段階認証を迂回する手口があると投稿された。本物はアプリ名「Muse from Meta」で、提供元は「Meta Platforms, Inc.」とされる。心当たりのあるアプリを入れていた場合は削除し、Facebookの全セッションからログアウトしてパスワードを変更することが推奨されている。",
+      "title": "Museを装う偽アプリがアプリストアに出回っているという警告"
+    },
+    {
+      "card": 58,
+      "category": "その他",
+      "id": "2026-12-22-m03",
+      "importance": 2,
+      "pick": false,
+      "sources": [
+        {
+          "name": "たいやき",
+          "url": "https://x.com/tai_nesoberi/status/2134504314903421311"
+        }
+      ],
+      "summary": "日本でWebから契約した場合の料金として、無料版0円、Power月2,799円、Maximum月13,990円というまとめが投稿された。週間トークン枠はPowerが5億、Maximumが30億で、無料版の上限は公式ヘルプでは非公開とされる。Powerはアプリ契約だと月3,499円となり、追加購入したトークンには有効期限がないという。料金や枠の変更発表ではなく、現時点の条件を整理した投稿である。",
+      "title": "2026年12月時点のMuse料金と週間トークン枠のまとめが投稿された"
+    }
+  ]
+}
