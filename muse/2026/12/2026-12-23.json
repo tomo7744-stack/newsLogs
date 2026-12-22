@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-23",
+  "edition": "muse",
+  "collected_at": "2026-12-23T07:53:38+09:00",
+  "items": [
+    {
+      "id": "2026-12-23-m01",
+      "category": "公式発表",
+      "title": "Muse Networkと共有スペースの順次展開が発表された",
+      "summary": "近しい人と接続し、互いのMuse同士で予定調整や家庭のToDo、日常の共有を行うMuse Networkと、作ったスペースを友人・家族・同僚と共有して共同更新できる共有スペースが、公式に発表され順次展開が始まったと投稿された。共有する相手と内容は自分で選び、やり取りは承認する形で、共有対象はFeedや目標にも及ぶと開発者が投稿した。",
+      "importance": 2,
+      "pick": false,
+      "card": 60,
+      "sources": [
+        {
+          "name": "Muse",
+          "url": "https://x.com/Muse/status/2135114649427116080"
+        },
+        {
+          "name": "Muse",
+          "url": "https://x.com/Muse/status/2135118114207547806"
+        },
+        {
+          "name": "Alexandr Wang",
+          "url": "https://x.com/alexandr_wang/status/2135107362432143592"
+        },
+        {
+          "name": "Tarek Sheasha",
+          "url": "https://x.com/bigT_sheesh/status/2135125916766593535"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-m02",
+      "category": "新機能",
+      "title": "会話要約を広告等に使うInterests、新規ユーザーは初期オンと投稿された",
+      "summary": "12月18日に出たInterestsは、Museとの会話から興味・関心や買い物の好みの要約を作り、InstagramやFacebookと共有して広告や表示の個人化に使う仕組みだとまとめが投稿された。既存ユーザーは自分でオンにする形だが、他のプロフィールがある新規ユーザーは初期オンで、日本では12月21日時点で設定画面での確認例がなく提供時期も未公表だと投稿された。",
+      "importance": 2,
+      "pick": false,
+      "card": 61,
+      "sources": [
+        {
+          "name": "あっきー｜AIを現場に落とす人",
+          "url": "https://x.com/Akki_AI7/status/2134846569623028041"
+        },
+        {
+          "name": "StudioYebisu",
+          "url": "https://x.com/studio_yebisu/status/2135085499048161529"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-m03",
+      "category": "その他",
+      "title": "skills.shの人気ランキングが悪性スキルで汚染されたと報告された",
+      "summary": "JFrog Securityの報告として、スキル配布サイトskills.shの人気リストが少なくとも5,050個の偽スキルと約1億回の偽インストール数で上位を占められ、首位もなりすましだったと投稿された。インストールスクリプトがWindows向け情報窃取マルウェアを運ぶとされ、人気順や安全バッジではなく作者と公式リポジトリの確認が呼びかけられた。",
+      "importance": 2,
+      "pick": false,
+      "card": 62,
+      "sources": [
+        {
+          "name": "Eric H",
+          "url": "https://x.com/airekeblz/status/2135071680603308462"
+        },
+        {
+          "name": "JFrog Security",
+          "url": "https://x.com/JFrogSecurity/status/2134977174453014851"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-m04",
+      "category": "障害",
+      "title": "返答で隅付き括弧を使うと囲まれた文字が画面から消えることがあると投稿された",
+      "summary": "Museの返答で黒い隅付き括弧を使うと、囲まれた言葉がユーザー側の画面で中身ごと見えなくなることがあると投稿された。Muse側の履歴には残るため認識がずれ、完全なエスケープ対策はなさそうで、ブラウザとスマホで結果が少し変わるとされている。",
+      "importance": 2,
+      "pick": false,
+      "card": 65,
+      "sources": [
+        {
+          "name": "地元のMeiMei",
+          "url": "https://x.com/ryomail724/status/2134819956261068849"
+        },
+        {
+          "name": "Yakiniku_Eater",
+          "url": "https://x.com/Yakiniku_Eater/status/2134471867125915919"
+        }
+      ]
+    }
+  ]
+}
