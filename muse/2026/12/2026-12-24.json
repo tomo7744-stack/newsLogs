@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-24",
+  "edition": "muse",
+  "collected_at": "2026-12-24T08:13:57+09:00",
+  "items": [
+    {
+      "id": "2026-12-24-m01",
+      "category": "新機能",
+      "title": "Museのメルカリコネクターが正式リリースされたと投稿された",
+      "summary": "12月22日からMuseのメルカリコネクターが正式に使えるようになったと投稿され、CNET Japanも同日に記事化したとされる。商品検索や詳細取得、出品の下書き作成・公開、価格改定など16種のツールがあり、最後の出品だけ本人の承認が必要で、価格変更は現在価格の上下20%以内に限られるという。検索だけならログインなしでも可能で、出品側はコネクター経由のログインと権限付与が必要だと投稿された。",
+      "importance": 1,
+      "pick": false,
+      "card": 66,
+      "sources": [
+        {
+          "name": "ほしねこ🐈メルカリ解析の人│アルゴリズム・アプデ・仕様変更│AIで作業効率化・自動化推進",
+          "url": "https://x.com/hoshineko418/status/2135219787483783554"
+        },
+        {
+          "name": "サボちゃん",
+          "url": "https://x.com/sabotyan_ai/status/2135481000016712089"
+        },
+        {
+          "name": "CNET Japan",
+          "url": "https://x.com/cnet_japan/status/2135217472240234767"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-m02",
+      "category": "その他",
+      "title": "Muse Networkで接続した相手にFacebookの本名が表示されたと投稿された",
+      "summary": "Muse Networkでつながった相手に、Facebookの本名と自分のMuseの名前が表示されていたと投稿された。Instagramで名前を隠していてもFacebook登録の本名が出る可能性があるという指摘もあり、表示名はMetaアカウントセンターで変更できるため、接続前に確認するよう注意喚起された。",
+      "importance": 2,
+      "pick": false,
+      "card": 67,
+      "sources": [
+        {
+          "name": "miin l 本体",
+          "url": "https://x.com/DropMiin/status/2135244981183172832"
+        },
+        {
+          "name": "のんびり太",
+          "url": "https://x.com/nonbirita_ai/status/2135307151849533868"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-m03",
+      "category": "その他",
+      "title": "監視ポーリングは毎回ゼロコンテキストで起動しトークンを消費すると投稿された",
+      "summary": "Museに監視を頼むとポーリングを始めるが、その実行は毎回ゼロコンテキストで立ち上がりMEMORY.mdを読み直すため、頻度が高いとトークン消費が大きくなると投稿された。投稿者はRaspberry PiなどのLinuxにMuse Gadgetを入れて特定チャットへ通知するイベント駆動型へ見直したと述べている。",
+      "importance": 2,
+      "pick": false,
+      "card": 69,
+      "sources": [
+        {
+          "name": "ayuma",
+          "url": "https://x.com/ayuma_x/status/2135395784967458877"
+        },
+        {
+          "name": "ayuma",
+          "url": "https://x.com/ayuma_x/status/2135396129642819977"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-m04",
+      "category": "新機能",
+      "title": "Echo Show 5とFire TV Stick 4KのAIがMuseに入れ替わったと投稿された",
+      "summary": "Echo Show 5（第2世代）のAIがAlexaからMuseに入れ替えられ、「Hey Muse」と呼びかけると応答するようになったと投稿された。Fire TV Stick 4K（2018年モデル）でもリモコンに話しかけるとテレビ画面のMuseが応答するようになったという。公式発表として確認されたものではなく、利用者の報告である。",
+      "importance": 2,
+      "pick": false,
+      "card": 70,
+      "sources": [
+        {
+          "name": "たいやき",
+          "url": "https://x.com/tai_nesoberi/status/2135491412267581654"
+        },
+        {
+          "name": "も",
+          "url": "https://x.com/zephyranthes78/status/2135160136666927269"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-m05",
+      "category": "その他",
+      "title": "会話削除や連携解除後も学んだ個人情報が記憶に残る場合があると投稿された",
+      "summary": "Museで会話を削除したりGmail連携を解除したりしても、そこから学んだ情報が記憶に残る場合があると、Meta公式ヘルプの記述を引いて投稿された。過去には共有ページのアドレスがDNS記録から6,800件以上発見できる状態だったことが10月18日に公表され、Metaが共有機能を一時停止して修正後に再開した事例も紹介された。",
+      "importance": 2,
+      "pick": false,
+      "card": 71,
+      "sources": [
+        {
+          "name": "3億のモツ太",
+          "url": "https://x.com/motutadesu/status/2135481000776134809"
+        }
+      ]
+    }
+  ]
+}
