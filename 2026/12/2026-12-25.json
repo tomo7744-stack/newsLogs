@@ -1,7 +1,7 @@
 {
   "date": "2026-12-25",
   "edition": "evening",
-  "collected_at": "2026-12-25T14:33:05+09:00",
+  "collected_at": "2026-12-25T18:50:21+09:00",
   "items": [
     {
       "id": "2026-12-25-01",
@@ -108,6 +108,118 @@
         {
           "name": "Yahoo News（Reuters）",
           "url": "https://www.yahoo.com/news/us/article/congress-passes-ai-chip-export-controls-amid-fallout-from-nvidia-scandal-110940824.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-07",
+      "category": "国内",
+      "title": "マイナポータル不正アクセス、約30万人分の個人情報が流出した可能性",
+      "summary": "デジタル庁は、電子申請システムへの不正アクセスで約30万人分の氏名・住所などが流出した可能性があると発表した。うちマイナンバーは約9000人分、口座番号は約1万1000人分。引っ越しやパスポートなどの電子申請は停止中で、行政デジタル化への信頼が問われる。",
+      "importance": 3,
+      "pick": false,
+      "sources": [
+        {
+          "name": "時事ドットコム",
+          "url": "https://www.jiji.com/jc/article?k=2026122500525&g=flash"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUA253Z60V21C26A2000000/"
+        },
+        {
+          "name": "Impress Watch",
+          "url": "https://www.watch.impress.co.jp/docs/news/2168095.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-08",
+      "category": "経済",
+      "title": "今年度の第2次補正予算案を閣議決定、総額14兆1055億円",
+      "summary": "政府は来年度予算案と同じ日に、今年度の第2次補正予算案を閣議決定した。高市首相は、補正予算への依存からの脱却を含む予算編成改革を実現できたと述べており、今後は国会審議で規模と中身が問われる。",
+      "importance": 2,
+      "pick": false,
+      "sources": [
+        {
+          "name": "NHK",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261225de97315"
+        },
+        {
+          "name": "時事ドットコム",
+          "url": "https://www.jiji.com/jc/article?k=2026122500459&g=flash"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-09",
+      "category": "経済",
+      "title": "日経平均370円安の6万245円、半導体株に売り　円は一時162円台",
+      "summary": "25日の日経平均は前日比370円35銭安の6万0245円04銭で反落した。米半導体株安を受けてAI・半導体関連が売られ、海外市場の多くが休場で売買代金は今年最低。円相場は一時1ドル162円台まで下げた。",
+      "importance": 2,
+      "pick": false,
+      "sources": [
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOFL2553G0V21C26A2000000/"
+        },
+        {
+          "name": "中日新聞",
+          "url": "https://chunichi.co.jp/article/1358271"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-10",
+      "category": "海外",
+      "title": "トランプ氏、キューバへの軍事行動の要否を「数週間内」に判断と表明",
+      "summary": "トランプ米大統領はクリスマスイブ（日本時間25日）、ルビオ国務長官がキューバ側と協議を重ねているとしたうえで、軍事作戦が必要かを数週間内に決めると述べた。米軍はグアンタナモ基地の部隊を増やしており、年明けにかけて緊張が高まる恐れがある。",
+      "importance": 2,
+      "pick": false,
+      "sources": [
+        {
+          "name": "Fox News",
+          "url": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave"
+        },
+        {
+          "name": "Clash Report",
+          "url": "https://clashreport.com/world/articles/trump-says-rubio-is-speaking-to-cuba-as-decision-on-military-action-nears-p0p4f6k5l0k"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-11",
+      "category": "国内",
+      "title": "高市首相、関文科相の進退に含み　政治資金問題で辞任要求",
+      "summary": "高市首相は関文科相の進退を問われ、心身の疲労で所管行政に専念できない状況が続けば判断する場合があると述べた。政治資金パーティーをめぐる問題で野党は辞任を求めており、年明けの通常国会を前に政権の火種となっている。",
+      "importance": 2,
+      "pick": false,
+      "sources": [
+        {
+          "name": "時事ドットコム",
+          "url": "https://www.jiji.com/jc/article?k=2026122500467&g=flash"
+        },
+        {
+          "name": "NHK",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261225de97489"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-12",
+      "category": "AI",
+      "title": "成長戦略の実行計画を閣議決定、半導体とAIに重点投資",
+      "summary": "政府は日本成長戦略実行計画を閣議決定した。半導体では5年間で官民39.4兆円の投資と、2030年に国内生産の半導体売上高15兆円を目標に掲げる。AI時代の産業競争力を左右する計画で、今後は実際の投資の進み方が焦点になる。",
+      "importance": 2,
+      "pick": false,
+      "sources": [
+        {
+          "name": "首相官邸（閣議案件）",
+          "url": "https://www.kantei.go.jp/jp/kakugi/2026/kakugi-2026122501.html"
+        },
+        {
+          "name": "内閣官房（実行計画PDF）",
+          "url": "https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/pdf/jgs_plan2026.pdf"
         }
       ]
     }
