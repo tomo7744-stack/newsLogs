@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-22",
+  "edition": "evening",
+  "collected_at": "2026-12-25T14:45:00+09:00",
+  "items": [
+    {
+      "id": "2026-12-22-01",
+      "category": "国内",
+      "title": "陸自3尉死亡で小泉防衛相が釈明、「集団暴行とは想像できず」",
+      "summary": "陸自OBらの「私的訓練」で3等陸尉が死亡した事件をめぐり、小泉防衛相が参院外交防衛委員会で答弁した。死亡翌日から3回届いた報告メールには「無数のアザ」との記載もあったが、暴行とは結び付かなかったと説明。野党は批判を強めており、防衛省内の報告体制と大臣の責任が問われている。",
+      "importance": 3,
+      "pick": false,
+      "sources": [
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUA220EB0S6A221C2000000/"
+        },
+        {
+          "name": "時事通信（Yahoo!ニュース）",
+          "url": "https://news.yahoo.co.jp/articles/b28fce745feba0e7bf2a9fdedfcf58cfbaaf7a89"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-02",
+      "category": "経済",
+      "title": "日経平均4日ぶり反落、425円安の6万1013円",
+      "summary": "米議会の半導体輸出規制強化の動きを受け、アドバンテストなどAI・半導体株が売られて指数を押し下げた。一方でTOPIXは上昇し、プライム市場では値上がり銘柄のほうが多く、下げは一部の値がさ株に偏っていた。",
+      "importance": 2,
+      "pick": false,
+      "sources": [
+        {
+          "name": "株探",
+          "url": "https://kabutan.jp/news/marketnews/?b=n202612221294"
+        },
+        {
+          "name": "株探",
+          "url": "https://kabutan.jp/news/marketnews/?b=n202612220981"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-03",
+      "category": "経済",
+      "title": "ソニー、タムロンへの買収提案を撤回",
+      "summary": "タムロンが、ソニーから完全子会社化の提案を取り下げるとの連絡を受けたと発表した。企業価値の向上につながるかで両社の認識がそろわず、協議の長期化を避けたという。タムロン株は一時16%安となったが、レンズでの協業関係は続く見通し。",
+      "importance": 2,
+      "pick": true,
+      "sources": [
+        {
+          "name": "ニュースイッチ（日刊工業新聞）",
+          "url": "https://newswitch.jp/p/51185"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOFL220RR0S6A221C2000000/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-04",
+      "category": "テクノロジー",
+      "title": "米下院、対中AI半導体の輸出規制法案を331対0で可決",
+      "summary": "米国時間21日の採決で上院に続いて下院も通過し、大統領の署名を待つ段階に入った。先端チップの対中販売を承認する前の議会通知や、クラウド経由の利用制限などを盛り込む。中国は対抗措置を警告し、EUも同盟国の装置販売に関わる条項に反対している。",
+      "importance": 3,
+      "pick": false,
+      "sources": [
+        {
+          "name": "米下院 投票記録",
+          "url": "https://clerk.house.gov/Votes/2026382"
+        },
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/c9e2cf6aa5d50855eb8328f43faa74f7"
+        },
+        {
+          "name": "World Report",
+          "url": "https://thetechpencil.com/article/world-report-2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-05",
+      "category": "海外",
+      "title": "EU、ウクライナに約100億ユーロを送金",
+      "summary": "欧州委員会が総額900億ユーロの支援融資から約100億ユーロを支払った。うち83.7億ユーロが防衛向けで、2026年分として予定していた450億ユーロをほぼ払い終えた。ウクライナの戦費と財政を欧州が支える構図が鮮明になっている。",
+      "importance": 2,
+      "pick": false,
+      "sources": [
+        {
+          "name": "欧州委員会",
+          "url": "https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur10-billion-ukraine-under-eur90-billion-ukraine-support-loan-2026-12-22_en"
+        },
+        {
+          "name": "Report",
+          "url": "https://report.az/en/other-countries/ec-transfers-approximately-10b-to-ukraine-as-part-of-90b-loan"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-06",
+      "category": "AI",
+      "title": "Anthropic、Claude Opus 5.6とSonnet 5.6を公開",
+      "summary": "21日付で新モデル2種が公開され、Sonnet 5.6は無料アカウントの標準モデルになった。Opus 5.6の価格は前モデルと同水準。高リスク分野の安全対策を加えるため、Opusの一般公開は当初より遅らせたという。",
+      "importance": 2,
+      "pick": false,
+      "sources": [
+        {
+          "name": "AI.info",
+          "url": "https://ai.info/daily/2026-12-22"
+        }
+      ]
+    }
+  ]
+}

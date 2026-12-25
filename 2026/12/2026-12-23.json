@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-23",
+  "edition": "evening",
+  "collected_at": "2026-12-23T19:52:00+09:00",
+  "items": [
+    {
+      "id": "2026-12-23-01",
+      "category": "経済",
+      "title": "日経平均816円安、米国の対中半導体輸出規制法案が重荷に",
+      "summary": "日経平均は前日比816円97銭安の6万196円63銭で取引を終え、一時は6万円割れ目前まで下げた。米議会で対中AI半導体輸出規制を強める法案が成立する見通しとなり、アドバンテストや東京エレクトロンなど半導体株が売られた。2日間の下げ幅は1200円を超え、中国の報復への警戒感も広がっている。",
+      "importance": 3,
+      "pick": false,
+      "sources": [
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/markets/stocks/"
+        },
+        {
+          "name": "THE GOLD ONLINE（Yahoo!ニュース）",
+          "url": "https://news.yahoo.co.jp/articles/bb87c7c4fce8ac2fbfb4f5f0a1e9a2bbc054b716"
+        },
+        {
+          "name": "日本インタビュ新聞",
+          "url": "https://www.media-ir.com/news/?p=192443"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-02",
+      "category": "海外",
+      "title": "中国、ガリウム無許可輸出で信越化学の現地法人など日系2社に計約125億円の罰金",
+      "summary": "中国商務省は、信越（長汀）科技と贛州三徳稀土産業が許可なく大量のガリウムを輸出したとして、それぞれ約4億4500万元、約7355万元の罰金と違法所得の没収を科した。中国は個別企業の違反で日中経済には影響しないと強調するが、半導体材料をめぐる輸出管理と日中間の緊張を映す動きとして注目される。",
+      "importance": 3,
+      "pick": true,
+      "sources": [
+        {
+          "name": "AFPBB News",
+          "url": "https://www.afpbb.com/articles/-/3668800"
+        },
+        {
+          "name": "ロイター（ニューズウィーク日本版）",
+          "url": "https://www.newsweekjapan.jp/articles/-/344271"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-03",
+      "category": "国内",
+      "title": "生活保護費、2027年10月から11.1%引き上げへ",
+      "summary": "厚生労働省は生活保護費を2027年10月から11.1%引き上げる方針を固めた。物価上昇に加え、予定されている消費減税の影響も考慮した改定とされる。受給世帯の生活水準や自治体の負担に関わる大きな見直しとなる。",
+      "importance": 2,
+      "pick": false,
+      "sources": [
+        {
+          "name": "朝日新聞",
+          "url": "https://smart.asahi.com/v/article/ASVDQ2JXNVDQUTFL00SM.php"
+        },
+        {
+          "name": "共同通信（埼玉新聞）",
+          "url": "https://www.saitama-np.co.jp/articles/228975/postDetail"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-04",
+      "category": "海外",
+      "title": "クリスマス停戦直前、ロシアとウクライナが攻撃を応酬",
+      "summary": "24日から始まる初の48時間クリスマス停戦を前に、ロシアはキーウやザポリージャをミサイル攻撃し、ウクライナ側は少なくとも8人が死亡したと発表した。ウクライナも初の国産弾道ミサイルでロシアを攻撃したと主張しており、停戦が守られるかが焦点となる。",
+      "importance": 3,
+      "pick": false,
+      "sources": [
+        {
+          "name": "Reuters（U.S. News）",
+          "url": "https://www.usnews.com/news/world"
+        },
+        {
+          "name": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-05",
+      "category": "海外",
+      "title": "フィリピン議会、ソット氏を新副大統領に承認",
+      "summary": "フィリピン議会の上下両院は、弾劾裁判で罷免されたサラ・ドゥテルテ前副大統領の後任として、マルコス大統領が指名したビセンテ・ソット上院議員を承認した。ドゥテルテ氏は公職就任も永久に禁じられ、2028年大統領選の構図が大きく変わる。",
+      "importance": 2,
+      "pick": false,
+      "sources": [
+        {
+          "name": "AP（U.S. News）",
+          "url": "https://www.usnews.com/news/world"
+        },
+        {
+          "name": "GMA News",
+          "url": "https://www.gmanetwork.com/news/topstories/nation/1013295/house-seen-to-ratify-sotto-nomination-on-dec-23-2026-says-house-leaders/story/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-06",
+      "category": "AI",
+      "title": "Google DeepMind、AIエージェントの行動を実行前にチェックする監視エージェントを公開",
+      "summary": "Google DeepMindは、AIエージェントの操作を実行前に検査するセキュリティ監視エージェントの初期評価を公表した。決まったルールによるチェックとAIによる判断を組み合わせ、試験ではプロンプトインジェクションの成功率を既存の対策に比べて約3分の1に下げた。エージェントが自律的に動く場面が増えるなか、安全対策の実用例として重要。",
+      "importance": 2,
+      "pick": false,
+      "sources": [
+        {
+          "name": "The Independent AI",
+          "url": "https://theindependentai.com/news/2026-12-23"
+        },
+        {
+          "name": "DEV Community",
+          "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-23-2026-deepmind-guards-agents-in-real-time-openai-publishes-a-safety-2ini"
+        }
+      ]
+    }
+  ]
+}

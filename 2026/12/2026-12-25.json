@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-25",
+  "edition": "evening",
+  "collected_at": "2026-12-25T14:33:05+09:00",
+  "items": [
+    {
+      "id": "2026-12-25-01",
+      "category": "国内",
+      "title": "2027年度予算案を閣議決定、総額151兆円台で過去最大",
+      "summary": "政府は一般会計総額約151.7兆円の2027年度予算案を閣議決定した。前年度当初の122兆円から大きく膨らみ、当初予算と補正の一体編成、防衛費や成長投資、食料品の消費税減税などを盛り込む一方、好調な税収を背景に新規国債は39兆円台に抑える。税収の上振れ頼みを懸念する声もある。",
+      "importance": 3,
+      "pick": false,
+      "sources": [
+        {
+          "name": "NHK",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261225de97243"
+        },
+        {
+          "name": "nippon.com",
+          "url": "https://www.nippon.com/ja/articles/-/59442"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-02",
+      "category": "国内",
+      "title": "こども性暴力防止法が施行、「日本版DBS」の稼働は延期",
+      "summary": "学校や保育所などに子どもへの性被害を防ぐ取り組みを義務づける法律が25日に施行された。ただ、職員の性犯罪歴を照会する「日本版DBS」は専用システムの不具合で稼働が先送りとなり、制度の要となる仕組みが始動しないままのスタートとなった。",
+      "importance": 2,
+      "pick": false,
+      "sources": [
+        {
+          "name": "NHK",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261225de97243"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-03",
+      "category": "経済",
+      "title": "12月の東京都区部物価は3.1%上昇、1年半ぶりの3%台",
+      "summary": "総務省が発表した12月の東京都区部消費者物価指数（中旬速報、生鮮食品除く）は前年同月比3.1%上昇し、11月の2.8%から伸びが拡大した。同日発表の11月完全失業率は2.5%、有効求人倍率は1.20倍。全国物価の先行指標として、1月の日銀会合をにらむ材料になる。",
+      "importance": 2,
+      "pick": false,
+      "sources": [
+        {
+          "name": "東京新聞（共同通信）",
+          "url": "https://www.tokyo-np.co.jp/article/537382"
+        },
+        {
+          "name": "OANDA証券",
+          "url": "https://www.oanda.jp/lab-education/market_news/tokyocpi-dec-2026-review/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-04",
+      "category": "経済",
+      "title": "英インペリアル取締役会がJT・アルトリアの約6兆円買収案に賛同姿勢、JT株は続伸",
+      "summary": "英たばこ大手インペリアル・ブランズの取締役会が、JTと米アルトリアによる1株40ポンド・総額約302億ポンドの「最終」提案を推奨する意向を示し、4度の拒否を経て前進した。実現すればJTが米国事業を取得する。東京市場ではJT株が大きく上昇し、正式提案の期限は1月15日に延びた。",
+      "importance": 3,
+      "pick": false,
+      "sources": [
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/business/business-deals/imperial-brands-board-backs-38bn-takeover-bid-from-japan-tobacco-altria"
+        },
+        {
+          "name": "Reuters（WTVB掲載）",
+          "url": "https://wtvbam.com/2026/12/24/imperial-provisionally-backs-final-38-5-billion-altria-japan-tobacco-offer/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-05",
+      "category": "海外",
+      "title": "ロシア・ウクライナのクリスマス停戦、おおむね維持",
+      "summary": "トランプ米大統領の仲介で始まった48時間のクリスマス停戦は、双方が一部違反を主張しつつもおおむね維持されている。直前にはロシアの大規模攻撃で死者が出ており、ウクライナは一時的な停戦を恒久化するよう求めている。年末年始と正教会のクリスマスにも停戦が予定される。",
+      "importance": 2,
+      "pick": false,
+      "sources": [
+        {
+          "name": "ロイター（Infoseek掲載）",
+          "url": "https://news.infoseek.co.jp/article/tvkanazawa_2026122501482465/"
+        },
+        {
+          "name": "Anadolu Agency",
+          "url": "https://aa.com.tr/en/russia-ukraine-war/christmas-ceasefire-between-russia-ukraine-goes-into-effect/4169217"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-06",
+      "category": "AI",
+      "title": "トランプ大統領、対中AI半導体輸出規制法案に署名すると表明",
+      "summary": "議会が全会一致で可決した先端AI半導体の輸出規制強化法案について、慎重姿勢だったトランプ大統領が一転して署名すると表明した。Nvidia製チップの中国密輸疑惑を受けた超党派の法案で、運用の詳細は大統領次第とも述べた。中国は対抗措置を警告しており、AI覇権競争と米中関係の新たな火種になる。",
+      "importance": 3,
+      "pick": true,
+      "sources": [
+        {
+          "name": "Washington Post",
+          "url": "https://www.washingtonpost.com/politics/2026/12/24/trump-says-hell-sign-chip-export-bill-suggests-hell-limit-it/"
+        },
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/homenews/administration/6301568-trump-to-sign-chip-export-legislation/"
+        },
+        {
+          "name": "Yahoo News（Reuters）",
+          "url": "https://www.yahoo.com/news/us/article/congress-passes-ai-chip-export-controls-amid-fallout-from-nvidia-scandal-110940824.html"
+        }
+      ]
+    }
+  ]
+}
