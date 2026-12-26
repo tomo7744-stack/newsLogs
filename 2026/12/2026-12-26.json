@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-26",
+  "edition": "evening",
+  "collected_at": "2026-12-26T21:47:46+09:00",
+  "items": [
+    {
+      "id": "2026-12-26-01",
+      "category": "国内",
+      "title": "大雪が帰省ラッシュを直撃、国内線204便が欠航",
+      "summary": "強い冬型の気圧配置で北海道や日本海側を中心に大雪となり、26日夜の時点で日航と全日空の国内線は204便が欠航した。北海道では列車488本が運休し、広い範囲で運転を見合わせた。27日にかけて積雪がさらに増えるおそれがあり、年末の移動への影響が続きそうだ。",
+      "importance": 3,
+      "pick": false,
+      "sources": [
+        {
+          "name": "NHK",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261226de98176"
+        },
+        {
+          "name": "北海道新聞",
+          "url": "https://www.hokkaido-np.co.jp/article/1434297/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-02",
+      "category": "海外",
+      "title": "クリスマス停戦が明けた直後、ロシアがキーウをミサイル攻撃",
+      "summary": "48時間の停戦が切れた約1時間後、ウクライナの首都キーウが弾道ミサイルで攻撃され、1人が死亡、13人が病院に運ばれた。市内の広い範囲で断水も起きた。年末年始にも予定されている停戦が、本格的な和平につながるかどうかに影を落としている。",
+      "importance": 3,
+      "pick": false,
+      "sources": [
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
+        },
+        {
+          "name": "NHK",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261226de98037"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-03",
+      "category": "経済",
+      "title": "ソフトバンクG、傘下SB Energyの上場計画を保留と報道",
+      "summary": "ソフトバンクグループが、データセンター子会社SB Energyの上場計画を保留にしたとブルームバーグが25日に報じた。OpenAI向けに米オハイオ州で進める5000億ドル規模の拠点の資金調達が課題になっている。会社側は第1期の2028年稼働の見通しを変えていないが、巨額のAI投資を支える資金の集めにくさが表れた形だ。",
+      "importance": 2,
+      "pick": false,
+      "sources": [
+        {
+          "name": "時事通信（Yahoo!ニュース）",
+          "url": "https://news.yahoo.co.jp/articles/2452e37db72125e95b11f7055056c83abfa652af"
+        },
+        {
+          "name": "MarketSpeaker",
+          "url": "https://marketspeaker.com/softbank-sb-energy-ipo-pause-ohio-data-center-financing/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-04",
+      "category": "海外",
+      "title": "サウジがイエメンの石油港を空爆、フーシ派系メディアが死傷者を報道",
+      "summary": "サウジアラビアが25日、イエメンのラスイサ港を空爆し、1人が死亡、10人が負傷したとフーシ派系メディアが伝えた。イエメン政府の当局者は、港近くの燃料を積んだトラックが標的だったと話している。双方の攻撃はここ数週間で激しくなっており、紅海周辺の緊張がさらに高まるおそれがある。",
+      "importance": 2,
+      "pick": false,
+      "sources": [
+        {
+          "name": "CGTN",
+          "url": "https://news.cgtn.com/news/2026-12-26/1-killed-in-Saudi-airstrikes-on-Yemen-s-Ras-Issa-port-Houthi-media-1TbewqSe424/p.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-05",
+      "category": "海外",
+      "title": "ミャンマーのミンアウンフライン大統領、27日から訪中へ",
+      "summary": "ミャンマーのミンアウンフライン大統領が27〜29日に中国を訪れ、桂林で開かれる瀾滄江・メコン協力の首脳会議に出席する。大統領就任後の訪中は6月に続き2回目。2月に予定する国内の和平会議を前に、中国との近さを示す狙いがあるとみられる。",
+      "importance": 2,
+      "pick": false,
+      "sources": [
+        {
+          "name": "Bangkok Post",
+          "url": "https://www.bangkokpost.com/world/3378823/myanmar-leader-to-visit-china-ahead-of-peace-conference"
+        },
+        {
+          "name": "Reuters（WHTC掲載）",
+          "url": "https://whtc.com/2026/12/25/myanmars-military-backed-leader-to-visit-china-ahead-of-peace-conference/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-06",
+      "category": "AI",
+      "title": "アルトマン氏、先端AIを監督する米連邦機関の新設を提案",
+      "summary": "OpenAIのサム・アルトマンCEOが23日（米国時間）、最先端AIを開発する少数の企業だけを対象にした連邦機関の新設を提案した。能力の上限を決め、それを超えるには安全性の立証を求める内容で、将来は人間と比べたAIの賢さにも制限が必要だとしている。開発側のトップが自ら上限を求めた形だが、実現を疑問視する議員もいる。",
+      "importance": 3,
+      "pick": true,
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/sam-altman-federal-ai-agency-limit-how-smart"
+        },
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/"
+        }
+      ]
+    }
+  ]
+}
