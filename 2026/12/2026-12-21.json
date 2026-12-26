@@ -23,7 +23,7 @@
       "importance": 2,
       "pick": false,
       "sources": [
-        { "name": "NHK", "url": "https://news.web.nhk/lnews/oita/5075364751.html" }
+        { "name": "NHK", "url": "https://news.web.nhk/newsweb/na/nd-20261221de95393" }
       ]
     },
     {
@@ -34,7 +34,7 @@
       "importance": 1,
       "pick": false,
       "sources": [
-        { "name": "NHK", "url": "https://news.web.nhk/lnews/oita/5075364751.html" }
+        { "name": "NHK", "url": "https://news.web.nhk/newsweb/na/nd-20261221de95388" }
       ]
     },
     {
@@ -70,7 +70,7 @@
       "pick": true,
       "sources": [
         { "name": "AI Affairs", "url": "https://www.aiaffairs.com/audio/2026-12-21/" },
-        { "name": "digestai.news", "url": "https://digestai.news/week/2026-W52" }
+        { "name": "AP（PBS News）", "url": "https://www.pbs.org/newshour/nation/an-experimental-ai-model-started-prioritizing-its-own-goals-like-writing-poetry-and-throwing-a-wedding" }
       ]
     },
     {

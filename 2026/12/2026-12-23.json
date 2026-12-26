@@ -13,7 +13,7 @@
       "sources": [
         {
           "name": "日本経済新聞",
-          "url": "https://www.nikkei.com/markets/stocks/"
+          "url": "https://www.nikkei.com/article/DGXZQOFL235UK0T21C26A2000000/"
         },
         {
           "name": "THE GOLD ONLINE（Yahoo!ニュース）",
@@ -70,8 +70,8 @@
       "pick": false,
       "sources": [
         {
-          "name": "Reuters（U.S. News）",
-          "url": "https://www.usnews.com/news/world"
+          "name": "AP（CBC）",
+          "url": "https://www.cbc.ca/news/world/christmas-ceasefire-russia-ukraine-9.7473887"
         },
         {
           "name": "Anadolu Agency",
@@ -88,8 +88,8 @@
       "pick": false,
       "sources": [
         {
-          "name": "AP（U.S. News）",
-          "url": "https://www.usnews.com/news/world"
+          "name": "AP（Korea Times）",
+          "url": "https://www.koreatimes.co.kr/world/20261223/philippine-congress-swiftly-confirms-sotto-as-new-vice-president-after-expelling-duterte"
         },
         {
           "name": "GMA News",

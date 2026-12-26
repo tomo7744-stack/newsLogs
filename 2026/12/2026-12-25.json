@@ -12,6 +12,10 @@
       "pick": false,
       "sources": [
         {
+          "name": "NHK",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287"
+        },
+        {
           "name": "nippon.com",
           "url": "https://www.nippon.com/ja/articles/-/59442"
         }
