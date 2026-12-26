@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-26",
+  "edition": "muse",
+  "collected_at": "2026-12-26T07:52:41+09:00",
+  "items": [
+    {
+      "id": "2026-12-26-m01",
+      "category": "公式発表",
+      "title": "Metaのデザインシステム「Astryx」がOSS化されたと投稿された",
+      "summary": "Metaが社内で長年使ってきたデザインシステム「Astryx」をオープンソース化したと投稿された。150種類以上のUIコンポーネントや、フォント・配色・余白・インタラクションのガイド、テーマやダークモード対応を含み、AIエージェントが設計ルールに沿って制作することも前提にされているという。",
+      "importance": 1,
+      "pick": false,
+      "card": 82,
+      "sources": [
+        {
+          "name": "依瑠樺いるか",
+          "url": "https://x.com/irukamuse/status/2136132028240445880"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-m02",
+      "category": "仕様変更",
+      "title": "動画生成は週間利用量・追加トークンとは別の週間クォータ制だと投稿された",
+      "summary": "無料プランでの実測として、Museの動画生成は表示される週間利用量や追加トークンとは別の週間クォータで管理され、裏側で作り直された分もクリップ換算で消費されると投稿された。一方、テロップ入れや連結、静止画ズーム、音声付けなどの編集作業は動画生成クォータの対象外だとされ、リセットの起点や作れる本数は未確定だという。",
+      "importance": 2,
+      "pick": false,
+      "card": 84,
+      "sources": [
+        {
+          "name": "プロンプトファン｜AI広場",
+          "url": "https://x.com/promptfan2026/status/2136086611016507803"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-m03",
+      "category": "公式発表",
+      "title": "Alexandr Wangが12月のMuse大型ローンチを総括し、追加発表を予告",
+      "summary": "MetaのChief AI OfficerであるAlexandr Wangが、Muse Video 2、Muse Network、Muse Shared Spaces、Muse for Windows、50か国以上への展開など12月のローンチを列挙し、12月はまだ終わっていないとして年末の追加発表をほのめかした。具体的な製品名や日付、日本提供の有無は示されていない。",
+      "importance": 1,
+      "pick": false,
+      "card": 86,
+      "sources": [
+        {
+          "name": "Alexandr Wang",
+          "url": "https://x.com/alexandr_wang/status/2135950184710574230"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-m04",
+      "category": "その他",
+      "title": "Muse連携の3Dサービス「Muse Earth」がβテスターを先着募集",
+      "summary": "AIと一緒に3Dの世界を作って遊べる外部サービス「Muse Earth」が、先着・人数限定でβテスターを募集していると投稿された。Museと連携すると明日の予定を話したり調べ物をしたりでき、無料でブラウザからすぐ遊べるが、上限に達したら一旦締め切るという。外部サービスへ予定や記憶のどこまでが共有されるかは確認が必要だとされた。",
+      "importance": 1,
+      "pick": false,
+      "card": 90,
+      "sources": [
+        {
+          "name": "ノトフ（川本龍）／DreamCore",
+          "url": "https://x.com/notf/status/2136216715667353742"
+        }
+      ]
+    }
+  ]
+}
