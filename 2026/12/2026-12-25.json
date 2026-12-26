@@ -12,10 +12,6 @@
       "pick": false,
       "sources": [
         {
-          "name": "NHK",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261225de97243"
-        },
-        {
           "name": "nippon.com",
           "url": "https://www.nippon.com/ja/articles/-/59442"
         }
@@ -80,8 +76,8 @@
       "pick": false,
       "sources": [
         {
-          "name": "ロイター（Infoseek掲載）",
-          "url": "https://news.infoseek.co.jp/article/tvkanazawa_2026122501482465/"
+          "name": "BBC News（Yahoo!ニュース）",
+          "url": "https://news.yahoo.co.jp/articles/ed0a9d58c37ceeae5367feae98ab7f1566e44bb6"
         },
         {
           "name": "Anadolu Agency",
