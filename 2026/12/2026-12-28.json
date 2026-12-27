@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-28",
+  "edition": "evening",
+  "collected_at": "2026-12-28T07:56:39+09:00",
+  "items": [
+    {
+      "id": "2026-12-28-01",
+      "category": "海外",
+      "title": "トランプ氏、対中AI半導体の規制法案に「署名しない」　発効は容認",
+      "summary": "トランプ大統領が27日（米国時間）、AI半導体の輸出規制を強める法案に署名しないとSNSで表明した。24日には署名すると述べていたが、方針を変えた。拒否権は使わないため、法案は1月初めに署名なしで成立する見通しで、対抗措置を警告している中国との関係や半導体業界への影響が焦点になる。",
+      "importance": 3,
+      "pick": true,
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions"
+        },
+        {
+          "name": "CNN（KEYT掲載）",
+          "url": "https://keyt.com/politics/cnn-us-politics/2026/12/27/trump-says-he-wont-sign-chip-export-bill-but-will-allow-it-to-take-effect/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-02",
+      "category": "海外",
+      "title": "ウクライナ、国産ミサイルだけでロシアの兵器部品工場を攻撃と発表",
+      "summary": "ゼレンスキー大統領は27日、ロシア西部ブリャンスク州にあるミサイル用電子部品の工場を、自国製のミサイルだけで攻撃したと発表した。国産のミサイルのみによるロシア領内への攻撃は初めてだとしている。供給に限りがある欧米製への依存を減らす動きだが、工場の被害の程度は確認されていない。",
+      "importance": 3,
+      "pick": false,
+      "sources": [
+        {
+          "name": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/27/ukraine-says-it-hit-russian-missile-parts-plant-using-only-homegrown-missiles/"
+        },
+        {
+          "name": "Reuters（The Standard掲載）",
+          "url": "https://www.thestandard.com.hk/world/article/352436/Ukraine-strikes-Russia-using-only-domestic-missiles-for-first-time-Zelenskiy-says"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-03",
+      "category": "国内",
+      "title": "北海道岩内町で住宅兼店舗など6棟焼ける火事、4人の遺体発見",
+      "summary": "27日午前1時ごろ、北海道岩内町の新聞販売店を兼ねた住宅から火が出て周辺に燃え広がり、6棟が焼けた。焼け跡から4人の遺体が見つかり、子どもを含む家族5人と連絡が取れていない。鎮火までに約20時間半かかり、警察と消防は28日も捜索を続ける。",
+      "importance": 3,
+      "pick": false,
+      "sources": [
+        {
+          "name": "NHK",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261227de98690"
+        },
+        {
+          "name": "STVニュース北海道（Yahoo!ニュース）",
+          "url": "https://news.yahoo.co.jp/articles/d7dc8e7e93f37d5f40915866b9724e7513cd1905"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-04",
+      "category": "経済",
+      "title": "経産省、重要技術の国外提供に事前届け出制を検討",
+      "summary": "経済産業省が、企業が重要技術を国外に提供する前に国への届け出を求める制度の導入を検討していると、NHKが28日に伝えた。日本経済新聞の22日の報道によると、外為法の改正案を2027年の国会に出すことを目指し、国内経済に深刻な悪影響が及ぶ懸念があれば中止を求める。軍事転用の可能性がある技術以外にも対象が広がるため、海外と取引する企業の実務に影響しそうだ。",
+      "importance": 2,
+      "pick": false,
+      "sources": [
+        {
+          "name": "NHK",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261227de98664"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUA228MY0S6A221C2000000/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-05",
+      "category": "海外",
+      "title": "カリブ共同体、米国とキューバの対話の仲介を申し出",
+      "summary": "カリブ共同体（カリコム）が27日、軍事衝突を避けるため、米国とキューバの対話を仲介する用意があると表明した。トランプ大統領は軍事作戦の是非を数週間内に決めるとしており、米軍機の周辺への展開も進んでいる。ただ、トリニダード・トバゴが声明に加わらず、ガイアナも態度を留保し、域内の足並みはそろっていない。",
+      "importance": 2,
+      "pick": false,
+      "sources": [
+        {
+          "name": "AFP（GMA News掲載）",
+          "url": "https://www.gmanetwork.com/news/topstories/world/1013867/caribbean-bloc-offers-to-mediate-between-cuba-and-the-us/story/"
+        },
+        {
+          "name": "Caribbean National Weekly",
+          "url": "https://www.caribbeannationalweekly.com/posts/caricom-offers-to-mediate-us-cuba-tensions-as-trinidad-and-tobago-rejects-regional-statement"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-06",
+      "category": "AI",
+      "title": "OpenAI、数学の難問「BSD予想」の完全な形も証明したと主張",
+      "summary": "OpenAIが、未公開の社内AIモデルでバーチ・スウィンナートン＝ダイヤー予想の強い形まで証明したとする論文8本、計2478ページを公開した。19日に主張した「ランク」部分の証明からさらに踏み込んだ内容だ。査読も新しい証明の第三者による検証もまだで、AIが出す膨大な証明を人間がどう確かめるかが課題になる。",
+      "importance": 2,
+      "pick": false,
+      "sources": [
+        {
+          "name": "ShiftDelete.Net",
+          "url": "https://shiftdelete.net/en/openai-strong-birch-swinnerton-dyer-conjecture-abelian-varieties"
+        },
+        {
+          "name": "CASRAI",
+          "url": "https://casrai.org/news/openai-full-bsd-formula-proof-claim-2026"
+        }
+      ]
+    }
+  ]
+}
