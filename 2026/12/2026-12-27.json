@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-27",
+  "edition": "evening",
+  "collected_at": "2026-12-28T08:06:36+09:00",
+  "items": [
+    {
+      "id": "2026-12-27-01",
+      "category": "国内",
+      "title": "宮崎県知事選、東国原英夫氏が現職を破り16年ぶりに返り咲き",
+      "summary": "27日投開票の宮崎県知事選で、元知事の東国原英夫氏（69）が、5期目を目指した現職の河野俊嗣氏（62）らを破って当選した。投票率は60.52%で、前回の56.69%を上回った。県内総生産を10年で倍にすると公約しており、人口減少への対応と合わせて実行力が問われる。",
+      "importance": 3,
+      "pick": false,
+      "sources": [
+        {
+          "name": "時事通信（nippon.com、英語）",
+          "url": "https://www.nippon.com/en/articles/-/59603"
+        },
+        {
+          "name": "東スポWEB",
+          "url": "https://www.tokyo-sports.co.jp/articles/-/414661"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-02",
+      "category": "海外",
+      "title": "イスラエル、ベイルート近郊でヒズボラの軍事部門トップを殺害",
+      "summary": "イスラエル軍が26日にベイルートの南で空爆を行い、ヒズボラの参謀総長アブイッサ氏を殺害したと発表した。ヒズボラも死亡を認め、27日に葬儀を営んだ。6月の停戦発効後、ベイルート周辺への攻撃は初めてとされ、停戦の行方が不透明になっている。",
+      "importance": 3,
+      "pick": false,
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know"
+        },
+        {
+          "name": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/27/hezbollah-confirms-its-military-chief-was-killed-in-israeli-strike-near-beirut/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-03",
+      "category": "海外",
+      "title": "ロシアの攻撃でウクライナ各地に死者、少なくとも13人",
+      "summary": "クリスマス停戦が明けたウクライナで、東部ドネツク州やハルキウ州など各地がロシア軍の攻撃を受け、27日に発表された死者は少なくとも13人に上った。オデーサ州では赤十字の倉庫も壊れ、ポーランドとモルドバでは無人機の墜落が報告された。31日からは次の停戦が予定されており、守られるかどうかが和平交渉の試金石になる。",
+      "importance": 3,
+      "pick": false,
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine"
+        },
+        {
+          "name": "AP通信（KSAT掲載）",
+          "url": "https://www.ksat.com/news/world/2026/12/27/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-04",
+      "category": "経済",
+      "title": "中国の工業利益、11月は4.9%増に減速　AI関連と自動車で明暗",
+      "summary": "中国国家統計局が27日、11月の工業企業の利益が前年同月比4.9%増だったと発表した。10月の20.1%増から大きく鈍った。1〜11月の累計は14.8%増だが、AI需要に沸く電子機器製造が103.1%増えた一方で自動車製造は28.5%減っており、回復が一部の業種に偏っている。",
+      "importance": 2,
+      "pick": false,
+      "sources": [
+        {
+          "name": "中国国家統計局（中国語）",
+          "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261227_1966160.html"
+        },
+        {
+          "name": "聯合新聞網（中国語）",
+          "url": "https://udn.com/news/story/7333/9965213"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-05",
+      "category": "国内",
+      "title": "神戸市垂水区で路線バスがマンションに衝突、15人けが",
+      "summary": "27日午前9時50分ごろ、神戸市垂水区の住宅街で路線バスがマンションの外壁に突っ込んだ。乗客と運転手の計15人がけがをしたが、全員意識はあるという。年末の住宅街で起きた路線バスの事故で、原因の解明が待たれる。",
+      "importance": 2,
+      "pick": false,
+      "sources": [
+        {
+          "name": "NHK",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261227de98511"
+        },
+        {
+          "name": "NHK（第一報）",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261227de98445"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-06",
+      "category": "AI",
+      "title": "AIを使ったサイバー攻撃か、中国の決済会社50社超の口座が標的に",
+      "summary": "中国の決済会社50社超につながる決済用口座が、AIツールを使ったとされるサイバー攻撃を受けたと財新が26日に報じ、27日に各国メディアが伝えた。攻撃は24日夜で、企業の業務システムに侵入して銀行へ不正な送金指示を出す手口とされ、数百万元を失った会社もある。9月下旬から世界で続くAI関連の金融攻撃が中国本土で報じられたのは初めてだが、使われたAIの種類は分かっていない。",
+      "importance": 3,
+      "pick": true,
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/world-news/ai-driven-cyberattacks-hit-china-s-payment-firms-on-christmas-eve-126122700172_1.html"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report"
+        }
+      ]
+    }
+  ]
+}
