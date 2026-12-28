@@ -1,0 +1,41 @@
+{
+  "collected_at": "2026-12-29T07:52:08+09:00",
+  "date": "2026-12-29",
+  "edition": "muse",
+  "items": [
+    {
+      "card": 109,
+      "category": "障害",
+      "id": "2026-12-29-m01",
+      "importance": 1,
+      "pick": false,
+      "sources": [
+        {
+          "name": "みみっくぅ",
+          "url": "https://x.com/Mimicxolydian/status/2137182891788718157"
+        }
+      ],
+      "summary": "ホスト側が約6GBを保持したまま空き不足となり、メモリを使う処理を走らせるとバルーンが縮んで空きが約800MiBから約6.3GiBへ戻ったと投稿された。手順の詳細は示されておらず、実行中プロセスへの影響も未確認。",
+      "title": "MuseのVMで空きメモリが戻らない事例が投稿された"
+    },
+    {
+      "card": 110,
+      "category": "その他",
+      "id": "2026-12-29-m02",
+      "importance": 2,
+      "pick": false,
+      "sources": [
+        {
+          "name": "null-sensei",
+          "url": "https://x.com/GOROman/status/2137039188491165820"
+        },
+        {
+          "name": "null-sensei",
+          "url": "https://x.com/GOROman/status/2137036185348477211"
+        }
+      ],
+      "summary": "Muse Networkの定期チェックインは接続相手ごとに初期ONで、1日数回、共有する予定や進展がないか裏で確認し、何もなければ送信しない仕組みだと投稿された。接続が多いと「何もなかった」確認のたびにコンテキストを読む分だけトークン消費が積み上がるため、投稿者は80件中79件がONだった接続すべてで定期チェックインをOFFにしたという。OFFでも依頼した連絡や相手から来た話への対応はできるという。",
+      "title": "Muse Networkの定期チェックインは初期ONでトークンを消費しうると投稿された"
+    }
+  ]
+}
