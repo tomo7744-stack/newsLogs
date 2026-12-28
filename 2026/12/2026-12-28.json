@@ -110,6 +110,114 @@
           "url": "https://casrai.org/news/openai-full-bsd-formula-proof-claim-2026"
         }
       ]
+    },
+    {
+      "id": "2026-12-28-07",
+      "category": "海外",
+      "title": "米軍がキューバの軍事施設を攻撃、ハバナ港のドローン倉庫を破壊と発表",
+      "summary": "米軍が28日午後4時ごろ（日本時間）、キューバの首都ハバナの港にある倉庫4棟をF35戦闘機で攻撃した。トランプ大統領は攻撃用ドローンやミサイルの開発計画を無力化したと主張したが、独立した検証はされておらず、キューバ政府は国際法違反だと非難している。米当局者は追加攻撃の予定はないとする一方、トランプ氏は報復があればさらに強力に攻撃すると警告しており、衝突が広がるかが焦点になる。",
+      "importance": 3,
+      "pick": false,
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+        },
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-08",
+      "category": "国内",
+      "title": "関文科相が辞任、後任に高階恵美子氏　高市政権で2人目の閣僚辞任",
+      "summary": "関芳弘文部科学相が28日、自身の政治資金パーティーをめぐる問題の責任を取って辞任し、後任に高階恵美子・元厚生労働副大臣が就いた。来月召集の通常国会への影響を考えた事実上の更迭とみられている。閣僚の辞任は10月の農水相に続いて2人目で、高市首相の政権運営に打撃となる。",
+      "importance": 3,
+      "pick": false,
+      "sources": [
+        {
+          "name": "時事通信",
+          "url": "https://www.jiji.com/jc/article?k=2026122800189&g=pol"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUA2227E0S6A221C2000000/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-09",
+      "category": "国内",
+      "title": "相模原障害者施設殺傷事件の植松聖死刑囚ら2人の死刑を執行",
+      "summary": "法務省は28日、2016年に相模原市の障害者施設で入所者ら45人を殺傷した植松聖死刑囚と、仮釈放中に女性を殺害した西山省三死刑囚の刑を執行したと発表した。執行は今年8月以来となる。植松死刑囚は再審を求めていたとされ、山下法相は慎重に検討したうえで命じたと説明しており、再審請求と執行の関係が改めて議論になりそうだ。",
+      "importance": 3,
+      "pick": false,
+      "sources": [
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUD157P00V10C26A7000000/"
+        },
+        {
+          "name": "毎日新聞（Yahoo!ニュース）",
+          "url": "https://news.yahoo.co.jp/articles/d7e8a982b2d898a9f6ed205f4e9514de56238811"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-10",
+      "category": "経済",
+      "title": "日経平均が続落、297円安の5万9947円で6万円割れ",
+      "summary": "28日の東京株式市場で、日経平均株価は前週末より297円77銭安い5万9947円27銭で取引を終えた。クリスマス休場の市場が多く手がかりが乏しいなか、半導体株の一角が売られ、下げ幅は一時400円を超えた。一方でTOPIXは5.61ポイント上昇しており、売りが市場全体に広がったわけではない。",
+      "importance": 2,
+      "pick": false,
+      "sources": [
+        {
+          "name": "OANDA証券",
+          "url": "https://www.oanda.jp/lab-education/market_news/mn_1050881_202612281756/"
+        },
+        {
+          "name": "共同通信（Yahoo!ニュース）",
+          "url": "https://news.yahoo.co.jp/articles/5fed6e4a9792ec45db3ec01ce8f5fc3fafa88f97"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-11",
+      "category": "海外",
+      "title": "セルビア大統領選、学生運動が推すサイチッチ氏が圧勝",
+      "summary": "27日投票のセルビア大統領選で、学生運動が擁立した化学者のラドミル・サイチッチ氏が約85％を得票して当選を確実にした。10月の議会選に続く勝利で、14年続いたブチッチ氏の体制からの転換が決定的になった。ただ、ブチッチ氏の与党だった進歩党が選挙をボイコットし、投票率は約33％にとどまった。",
+      "importance": 2,
+      "pick": false,
+      "sources": [
+        {
+          "name": "AP通信（WSLS掲載）",
+          "url": "https://www.wsls.com/news/world/2026/12/28/early-official-tally-confirms-student-candidate-saicic-won-serbia-presidency/"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-12",
+      "category": "AI",
+      "title": "Google、Geminiに暗号解読への悪用を防ぐ制限を導入",
+      "summary": "Googleが28日未明（日本時間）、最新AIモデルのGemini CarbonとNeonに、広く使われている暗号を破る目的の利用を防ぐ安全策を入れ始めたと発表した。AIを使った暗号研究の急速な進歩で、銀行取引や通信を守る暗号が破られるリスクが高まっているためだ。耐量子暗号への移行や防御目的の作業は引き続き使えるが、正当な依頼が誤って断られる場合もあるという。",
+      "importance": 2,
+      "pick": false,
+      "sources": [
+        {
+          "name": "9to5Google",
+          "url": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/"
+        },
+        {
+          "name": "Investing.com（Yahoo Finance掲載）",
+          "url": "https://finance.yahoo.com/technology/ai/articles/google-rolls-gemini-safeguards-ai-230009879.html"
+        }
+      ]
     }
   ]
 }
