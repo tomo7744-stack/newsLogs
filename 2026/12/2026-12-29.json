@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-29",
+  "edition": "evening",
+  "collected_at": "2026-12-29T19:53:03+09:00",
+  "items": [
+    {
+      "id": "2026-12-29-01",
+      "category": "海外",
+      "title": "キューバが米国と断交、国連安保理は緊急会合へ",
+      "summary": "米軍の攻撃を受けたキューバのディアスカネル大統領が、米国との断交を宣言した。一方で、対等な立場での対話には応じる意思も示している。中国とロシアの要請で、国連安保理は日本時間30日午前0時から緊急会合を開く予定。高市首相は29日、現地に滞在する日本人約40人全員の無事を確認したと明らかにした。",
+      "importance": 3,
+      "pick": true,
+      "sources": [
+        {
+          "name": "中日新聞",
+          "url": "https://www.chunichi.co.jp/article/1359599"
+        },
+        {
+          "name": "産経新聞（Yahoo!ニュース）",
+          "url": "https://news.yahoo.co.jp/articles/f2af0d326ff0c80e23b276291cf0d00df850cfb4"
+        },
+        {
+          "name": "時事通信（nippon.com）",
+          "url": "https://www.nippon.com/ja/articles/-/59648"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-02",
+      "category": "経済",
+      "title": "ホルムズ海峡でタンカー被害続く、原油が反発",
+      "summary": "ホルムズ海峡のオマーン付近で28日にタンカー2隻が攻撃を受け、29日のアジア時間の原油相場は供給不安から上昇した。北海ブレントは一時1.2％高の1バレル91.21ドルで、年初からの上昇率は約5割に達する。イランは制裁解除と海上封鎖の終了がなければ米国と交渉しない姿勢で、燃料価格の高止まりが続くおそれがある。",
+      "importance": 3,
+      "pick": false,
+      "sources": [
+        {
+          "name": "ロイター通信（Arab News掲載）",
+          "url": "https://www.arabnews.pk/business/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concern-3011343"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-03",
+      "category": "経済",
+      "title": "日経平均が808円高の6万755円、6万円台を回復",
+      "summary": "29日の日経平均株価は808円高の6万755円81銭と、この日の高値で取引を終えた。前日の米国市場でエヌビディアが上昇し、売られていた半導体関連株に買い戻しが入った。30日は今年最後の取引日となる大納会で、昨年末からの上昇率は約21％になっている。",
+      "importance": 2,
+      "pick": false,
+      "sources": [
+        {
+          "name": "OANDA証券",
+          "url": "https://www.oanda.jp/lab-education/market_news/mn_1051072_202612291759/"
+        },
+        {
+          "name": "CRYPTO TIMES",
+          "url": "https://crypto-times.jp/news-nikkei-808-yen-60755-close-1229/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-04",
+      "category": "国内",
+      "title": "元日から5日ごろにかけ大荒れの恐れ、Uターンに影響も",
+      "summary": "気象庁は29日、来年1月1日から5日ごろにかけて強い冬型の気圧配置となり、北日本から西日本で大荒れや大しけになる所があると発表した。警報級の大雪になる恐れもある。Uターンの時期と重なるため、飛行機の欠航や鉄道の運休、道路の通行止めに注意が必要だ。",
+      "importance": 2,
+      "pick": false,
+      "sources": [
+        {
+          "name": "共同通信（Yahoo!ニュース）",
+          "url": "https://news.yahoo.co.jp/articles/7190cfc490b3341ab0c8a912d8406cc5fe86e377"
+        },
+        {
+          "name": "tenki.jp",
+          "url": "https://tenki.jp/forecaster/t_yoshida/2026/12/29/41821.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-05",
+      "category": "海外",
+      "title": "韓国の最高裁長官の弾劾審判が始まる、憲法裁で初の準備手続き",
+      "summary": "韓国の憲法裁判所は29日、国会が弾劾訴追したチョ・ヒデ最高裁長官について、審判の最初の準備手続きを開いた。戒厳令が出た際の対応や、李在明大統領の選挙法違反事件の審理の進め方など、6つの訴追理由が争われる。長官側は司法の独立の侵害だと反発しており、政治と司法の関係を左右する審判になる。",
+      "importance": 2,
+      "pick": false,
+      "sources": [
+        {
+          "name": "SBS",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008915029"
+        },
+        {
+          "name": "JKN",
+          "url": "https://news.jkn.co.kr/editions/english/post/1208515"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-06",
+      "category": "AI",
+      "title": "Anthropic、Claudeのデスクトップアプリで端末情報を無断収集　担当者が謝罪",
+      "summary": "Anthropicが、Claudeのデスクトップアプリの一部利用者を対象に、十分な告知なしに端末の識別情報やネットワーク設定などを集めるテストをしていたことが分かり、29日に担当者が謝罪した。同社は不正な大量アカウントや転売の対策が目的で、会話や文書は集めていないと説明している。テストは終了し、法的に保存が必要なものを除いてデータを削除するとしているが、AIアプリの透明性が問われている。",
+      "importance": 2,
+      "pick": false,
+      "sources": [
+        {
+          "name": "Philstar Tech",
+          "url": "https://philstartech.com/news/2026/12/29/20917/anthropic-apologizes-claude-data-collection/"
+        },
+        {
+          "name": "Search Engine Journal",
+          "url": "https://www.searchenginejournal.com/anthropic-confirms-claude-desktop-spying-was-a-test/603119/"
+        }
+      ]
+    }
+  ]
+}
