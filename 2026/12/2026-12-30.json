@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-30",
+  "edition": "evening",
+  "collected_at": "2026-12-30T19:52:09+09:00",
+  "items": [
+    {
+      "id": "2026-12-30-01",
+      "category": "海外",
+      "title": "国連安保理が米国のキューバ攻撃で緊急会合、批判相次ぐ",
+      "summary": "米軍によるハバナ攻撃を受け、国連安全保障理事会が緊急会合を開いた。米国は自国を守るための行動だと主張したが、中国やロシアに加えてフランスなども国際法違反だと批判し、英国の首相も攻撃を支持できないと表明した。同盟国からも距離を置く声が出ており、カリブ共同体やメキシコが申し出ている仲介が進むかが焦点になる。",
+      "importance": 3,
+      "pick": false,
+      "sources": [
+        {
+          "name": "ABC News（豪）",
+          "url": "https://www.abc.net.au/news/2026-12-30/trump-cuba-strikes-face-mounting-criticism/107544330"
+        },
+        {
+          "name": "UN News",
+          "url": "https://news.un.org/en/story/2026/12/1169085"
+        },
+        {
+          "name": "NHK",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261230de99350"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-02",
+      "category": "海外",
+      "title": "ロシアが新年停戦の直前にキーウを攻撃",
+      "summary": "ロシア軍が30日早朝、ウクライナの首都キーウを攻撃し、福祉施設などに被害が出た。米国の仲介による48時間の新年停戦が、現地時間の30日午後11時すぎに始まる予定で、その直前の攻撃となった。30〜31日には双方700人ずつの捕虜交換も予定されるが、クリスマス停戦では互いに違反を非難しており、今回守られるかは見通せない。",
+      "importance": 3,
+      "pick": false,
+      "sources": [
+        {
+          "name": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/94190"
+        },
+        {
+          "name": "Kyiv Post（停戦の概要）",
+          "url": "https://www.kyivpost.com/post/94109"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-03",
+      "category": "経済",
+      "title": "大納会の日経平均は6万1060円、年末として初の6万円台",
+      "summary": "今年最後の取引となった30日の東京株式市場で、日経平均株価は304円高の6万1060円46銭で終えた。AI関連株は売られたが、NTTなど出遅れていた銘柄に買いが広がった。1年間の上げ幅は1万720円に達し、年末の終値としては3年連続で最高値を更新した。",
+      "importance": 3,
+      "pick": false,
+      "sources": [
+        {
+          "name": "時事エクイティ",
+          "url": "https://equity.jiji.com/market_conditions/2026123000644"
+        },
+        {
+          "name": "OANDA証券",
+          "url": "https://www.oanda.jp/lab-education/market_news/mn_1051278_202612301752/"
+        },
+        {
+          "name": "JKN",
+          "url": "https://news.jkn.co.kr/editions/japanese/post/1212004"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-04",
+      "category": "国内",
+      "title": "大阪市生野区の住宅密集地で8棟焼ける火事、2人死亡",
+      "summary": "30日午前3時半ごろ、大阪市生野区の住宅密集地で火事があり、8棟、約500平方メートルが焼けた。火元の住宅から運ばれた男女2人が死亡し、警察はこの家に住む70代の夫婦とみて身元と出火原因を調べている。近くの3歳の男の子も煙を吸って軽症で、住宅が密集した地域で火が燃え広がる怖さを示した。",
+      "importance": 2,
+      "pick": false,
+      "sources": [
+        {
+          "name": "読売テレビ（Yahoo!ニュース）",
+          "url": "https://news.yahoo.co.jp/articles/e0d5bbabc4f0588bdbdc23e0892abe552547be43"
+        },
+        {
+          "name": "ANN（KSB瀬戸内海放送）",
+          "url": "https://news.ksb.co.jp/ann/article/17173481"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-05",
+      "category": "国内",
+      "title": "能登地震の仮設住宅入居者、38%が自宅再建を断念・見通し立たず",
+      "summary": "共同通信が能登半島地震の仮設住宅で暮らす113人に聞いたところ、38%の43人が自宅の再建を断念したか、見通しが立っていないと答えた。断念した23人のうち17人が、理由に費用の高さを挙げた。元日で地震から3年になるが、今も約1万2千人が仮設住宅で暮らしており、住まいの確保が大きな課題として残っている。",
+      "importance": 2,
+      "pick": false,
+      "sources": [
+        {
+          "name": "共同通信（Yahoo!ニュース）",
+          "url": "https://news.yahoo.co.jp/articles/ba9fcbc677756688e8dad991ae2da6d83ca0e1d2"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-06",
+      "category": "AI",
+      "title": "Google、最新AI「Gemini 4」2モデルのコード盗難を公表",
+      "summary": "Googleは米国時間29日、Gemini 4 HydrogenとGemini 4 Carbonのコードがハッカーに盗まれたと発表した。24〜25日に従業員の認証情報に関わる弱点を突かれ、クラウドのテスト環境に侵入されたという。顧客データへのアクセスやモデル改ざんの兆候はないとしているが、盗まれた範囲は明らかにしていない。AIの中核である「重み」が含まれるかどうかで深刻さが大きく変わる。",
+      "importance": 3,
+      "pick": true,
+      "sources": [
+        {
+          "name": "ロイター（Yahoo!ニュース）",
+          "url": "https://news.yahoo.co.jp/articles/10edcfc0fbf06b4d3b39c8b3ac5432e6f1e3a2e8"
+        },
+        {
+          "name": "ABC News（豪）",
+          "url": "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416"
+        }
+      ]
+    }
+  ]
+}
