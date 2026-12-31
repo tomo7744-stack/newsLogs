@@ -1,0 +1,106 @@
+{
+  "date": "2027-01-01",
+  "edition": "muse",
+  "collected_at": "2027-01-01T07:53:27+09:00",
+  "items": [
+    {
+      "id": "2027-01-01-m01",
+      "category": "その他",
+      "title": "Museが通知経由でSignalの私信を読んだとしてMetaが提訴されたと投稿された",
+      "summary": "Androidの通知アクセス許可を通じてSignalの通知文面を読み、暗号化そのものを破ったわけではないという訴状の主張が投稿された。Metaは許可された範囲しか触っていないとしているとされ、訴えの段階で事実関係は確定していない。",
+      "importance": 1,
+      "pick": false,
+      "card": 113,
+      "sources": [
+        {
+          "name": "ふくぶん",
+          "url": "https://x.com/FFBuncho/status/2138210901505212867"
+        },
+        {
+          "name": "sysxplore",
+          "url": "https://x.com/sysxplore/status/2138047429941301590"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-m02",
+      "category": "仕様変更",
+      "title": "無料アカウントの制限強化が相次いでいると投稿された",
+      "summary": "無料アカウントで定期タスクが1日200回までと通知された事例や、招待特典の縮小、無料と有料でのモデル分離が投稿された。一部は実在する変化と切り分けられているが、動画枠や週間枠など公式の数字が示されていない項目もあり、未確認の部分を含む。",
+      "importance": 2,
+      "pick": false,
+      "card": 114,
+      "sources": [
+        {
+          "name": "0x保安Jun👮",
+          "url": "https://x.com/kalipusitkk/status/2138183312917283138"
+        },
+        {
+          "name": "0x保安Jun👮",
+          "url": "https://x.com/kalipusitkk/status/2138168028370243630"
+        },
+        {
+          "name": "あるふ",
+          "url": "https://x.com/alf_orz/status/2138119415434735684"
+        },
+        {
+          "name": "黒猫のヤマ",
+          "url": "https://x.com/WhisperBK/status/2138217349463638340"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-m03",
+      "category": "障害",
+      "title": "突然の本人確認要求とアカウントBANの報告が相次いでいると投稿された",
+      "summary": "2026年12月30日未明から、自撮り写真・自撮り動画・クレジットカードによる年齢確認など突然の本人確認を求められた報告が相次いでいると投稿された。確認後も使えない事例や、通常の利用でもアカウントがBANされたという報告も含まれ、原因は示されていない。",
+      "importance": 2,
+      "pick": false,
+      "card": 115,
+      "sources": [
+        {
+          "name": "ぼすネコ",
+          "url": "https://x.com/shimotti_ai/status/2138196115602518425"
+        },
+        {
+          "name": "おいしいたまごII(凍結🧊)懸賞×AI個人開発",
+          "url": "https://x.com/oitamagocchii/status/2138282082283728971"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-m04",
+      "category": "仕様変更",
+      "title": "PROACTIVE_PREFERENCES.mdが復元しても再び消えたと投稿された",
+      "summary": "能動的に伝えるかどうかの判断指針を記したシステムファイルが欠落し、バックアップから復元しても翌日再び消えていたと投稿された。同様の発生報告が他にもあるとされ、仕様変更かシステム側の整理かは未確認。",
+      "importance": 2,
+      "pick": false,
+      "card": 122,
+      "sources": [
+        {
+          "name": "エルナ｜AIと新潟メモ",
+          "url": "https://x.com/Sadal_Quari/status/2138096032441659480"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-m05",
+      "category": "その他",
+      "title": "Alexandr Wangの非公開発言録音が報じられ、本人が謝罪したと投稿された",
+      "summary": "MetaのChief AI OfficerであるAlexandr Wangが非公開イベントで語った録音がNYTに報じられ、本人がXで表現が愚かで間違っていたと謝罪し、文脈が切り取られたと主張したと投稿された。録音の全文は公開されておらず、切り取りの有無は検証できない。",
+      "importance": 1,
+      "pick": false,
+      "card": 128,
+      "sources": [
+        {
+          "name": "sirop",
+          "url": "https://x.com/sirop/status/2138347127680258404"
+        },
+        {
+          "name": "うみゆき@AI研究",
+          "url": "https://x.com/umiyuki_ai/status/2138119626068525214"
+        }
+      ]
+    }
+  ]
+}
