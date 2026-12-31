@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-31",
+  "edition": "evening",
+  "collected_at": "2026-12-31T19:52:33+09:00",
+  "items": [
+    {
+      "id": "2026-12-31-01",
+      "category": "海外",
+      "title": "ウクライナとロシア、48時間の新年停戦入り 捕虜も350人ずつ交換",
+      "summary": "米国が仲介した48時間の新年停戦が、日本時間31日朝に始まった。双方は30日に続いて31日も捕虜350人ずつを解放し、2日間の合計は1400人になった。ただしロシアは早くもウクライナ側の違反が420件あったと主張している。1月にはアブダビで次の協議が予定され、停戦が守られるかが和平の機運を左右する。",
+      "importance": 3,
+      "pick": false,
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors"
+        },
+        {
+          "name": "AP（KSAT）",
+          "url": "https://www.ksat.com/news/world/2026/12/31/russia-and-ukraine-enter-2-day-new-year-ceasefire-set-to-swap-more-prisoners/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-02",
+      "category": "海外",
+      "title": "トランプ氏、イランへの大規模攻撃再開を検討と報道 原油が急騰",
+      "summary": "米紙ニューヨーク・タイムズは、トランプ大統領がイランへの大規模な軍事攻撃の再開を真剣に検討していると報じた。最終決定はしておらず、時期や規模も不明だという。31日の原油市場では北海ブレントが一時5%を超えて上昇し、1バレル89ドル前後をつけた。ホルムズ海峡の輸送の混乱が続くなか、燃料費や物価をさらに押し上げるおそれがある。",
+      "importance": 3,
+      "pick": false,
+      "sources": [
+        {
+          "name": "ロイター（Khaleej Times）",
+          "url": "https://www.khaleejtimes.com/business/oil-prices-up-nearly-4-following-report-that-us-is-weighing-new-iran-strikes"
+        },
+        {
+          "name": "Stock Analysis",
+          "url": "https://stockanalysis.com/news/oil-jumps-trump-weighs-iran-strikes/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-03",
+      "category": "経済",
+      "title": "米国、中国車を少なくとも2042年まで締め出す法律が成立",
+      "summary": "トランプ大統領が、中国メーカーの乗用車の輸入・販売・米国内生産を少なくとも2042年まで禁じる法案に署名した。車が運転者のデータを集めることへの安全保障上の懸念と、雇用への影響が理由とされる。高関税などで中国車はすでに事実上入れなかったが、長期の法律になったことで、政権が代わっても方針を変えにくくなる。中国は保護主義だと反発している。",
+      "importance": 3,
+      "pick": true,
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html"
+        },
+        {
+          "name": "ABC News（豪）",
+          "url": "https://www.abc.net.au/news/2026-12-31/trump-signs-law-banning-chinese-cars-until-2042/107548260"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-04",
+      "category": "国内",
+      "title": "元日から日本海側中心に大雪・猛吹雪のおそれ、気象庁と国交省が警戒呼びかけ",
+      "summary": "気象庁と国土交通省は31日、元日から1週間ほど、北日本から西日本の日本海側を中心に大雪となり、交通に大きな影響が出るおそれがあると発表した。東海や近畿の平地でも積もる可能性がある。Uターンの時期と重なるため、冬用タイヤの装着に加え、移動の日時や経路の変更も検討するよう求めている。",
+      "importance": 3,
+      "pick": false,
+      "sources": [
+        {
+          "name": "NHK",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261231de99699"
+        },
+        {
+          "name": "ANN（Yahoo!ニュース）",
+          "url": "https://news.yahoo.co.jp/articles/9b96e03dc948d27d827a30cb6bcda31b230d0dd3"
+        },
+        {
+          "name": "tenki.jp",
+          "url": "https://tenki.jp/forecaster/deskpart/2026/12/31/41842.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-05",
+      "category": "国内",
+      "title": "尖閣周辺の中国当局船、今年は358日航行で過去最多",
+      "summary": "沖縄県の尖閣諸島周辺にある接続水域で、31日も中国海警局の船の航行が確認された。今年の航行日数は358日となり、2012年の国有化以降で最も多い。ほぼ毎日とどまる状態が常態化しており、海上保安庁の警備の負担や、偶発的な衝突への懸念が来年も続く。",
+      "importance": 2,
+      "pick": false,
+      "sources": [
+        {
+          "name": "NHK",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261231de99646"
+        },
+        {
+          "name": "新潟日報",
+          "url": "https://www.niigata-nippo.co.jp/articles/-/970720"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-06",
+      "category": "AI",
+      "title": "Anthropicもサイバー攻撃を阻止と公表、Googleのコード盗難の翌日",
+      "summary": "Anthropicのダリオ・アモデイCEOは米国時間30日、同社への不正侵入の試みを防いだとXで明らかにした。GoogleがGemini 4のコード盗難を公表した翌日で、2つの攻撃に関連があるかは分かっていない。同氏は検知や防御には運の要素も大きいとし、開発が遅くなっても業界全体で安全対策への投資を大幅に増やすべきだと訴えた。最先端AIそのものが攻撃の標的になっていることを示す動きだ。",
+      "importance": 3,
+      "pick": false,
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-google-ai-code-theft"
+        },
+        {
+          "name": "AFP（Gulf News）",
+          "url": "https://gulfnews.com/technology/anthropic-says-it-blocked-hacking-attempt-a-day-after-google-revealed-ai-code-theft-1.500801119"
+        }
+      ]
+    }
+  ]
+}
