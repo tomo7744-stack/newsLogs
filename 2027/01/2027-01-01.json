@@ -1,0 +1,119 @@
+{
+  "date": "2027-01-01",
+  "edition": "evening",
+  "collected_at": "2027-01-01T19:52:19+09:00",
+  "items": [
+    {
+      "id": "2027-01-01-01",
+      "category": "国内",
+      "title": "元日から大荒れ、明治神宮の倒木で5人けが 北海道は2日に386本運休へ",
+      "summary": "強い冬型の気圧配置で、元日の各地が暴風や雪に見舞われた。東京の明治神宮では午後1時40分ごろ高さ約10メートルの木が倒れ、初詣客5人が病院に運ばれた。北海道には暴風雪警報が出て、JR北海道は2日に特急など386本の運休を決めた。猛吹雪は3日にかけて続く見込みで、Uターンへの影響が懸念される。",
+      "importance": 3,
+      "pick": false,
+      "sources": [
+        {
+          "name": "時事通信",
+          "url": "https://www.jiji.com/jc/article?k=2027010100321&g=soc&m=rss"
+        },
+        {
+          "name": "NHK",
+          "url": "https://news.web.nhk/newsweb/na/nd-20270101de00084"
+        },
+        {
+          "name": "HTB北海道ニュース（Yahoo!ニュース）",
+          "url": "https://news.yahoo.co.jp/articles/dceba6a21b2cc0cd328a451ff11b5f3c6b875c9b"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-02",
+      "category": "国内",
+      "title": "能登半島地震から3年、輪島で追悼式 なお1万2000人余りが仮設住宅に",
+      "summary": "770人が亡くなった能登半島地震から3年となり、石川県輪島市の追悼式で遺族ら約270人が参列した。発生時刻の午後4時10分には黙とうがささげられた。今も1万2000人余りが仮設住宅で暮らす。今年は災害公営住宅への入居が本格化し、恒久的な住まいへ移れるかが復興の焦点になる。",
+      "importance": 3,
+      "pick": false,
+      "sources": [
+        {
+          "name": "NHK",
+          "url": "https://news.web.nhk/newsweb/na/nd-20270101de00085"
+        },
+        {
+          "name": "石川テレビ（Yahoo!ニュース）",
+          "url": "https://news.yahoo.co.jp/articles/b789a6934a1d9a83121da407ab0bbc80143ed407"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-03",
+      "category": "海外",
+      "title": "トランプ氏、イラン攻撃は「差し迫っていない」 イランは周辺国と協議へ",
+      "summary": "攻撃再開を検討中との報道を受け、トランプ大統領は米国時間31日、差し迫った動きはないと述べた。一方でイランの振る舞いへの不満も示し、イランのアラグチ外相は戦争への備えはあると警告した。イランは3日にもサウジアラビアやカタールなどの外相を招く見通し。報道で原油が5%超上がった直後だけに、対話が緊張を和らげるかが注目される。",
+      "importance": 3,
+      "pick": false,
+      "sources": [
+        {
+          "name": "ロイター（GMA News）",
+          "url": "https://www.gmanetwork.com/news/topstories/world/1014282/trump-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks/story/"
+        },
+        {
+          "name": "ロイター（Arab News Japan）",
+          "url": "https://www.arabnews.jp/en/middle-east/donald-trump-says-iran-strikes-not-imminent-as-tehran-seeks-regional-talks-3002175"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-04",
+      "category": "経済",
+      "title": "米国、カナダ車と部品の関税を35%に引き上げへ カナダは対抗措置を示唆",
+      "summary": "トランプ大統領が、カナダ製の乗用車と自動車部品にかける関税を25%から35%へ引き上げることを決めた。1週間以内に発効する見通し。カーニー首相は全く正当化できないと批判し、実施されれば相応の措置を取る構えだ。北米の自動車産業は国境をまたいで部品をやり取りしており、価格や雇用に影響が広がるおそれがある。",
+      "importance": 3,
+      "pick": false,
+      "sources": [
+        {
+          "name": "アルジャジーラ",
+          "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent"
+        },
+        {
+          "name": "CTV News",
+          "url": "https://www.ctvnews.ca/world/trumps-tariffs/article/trump-to-hit-canada-with-35-per-cent-tariff-on-vehicles-auto-parts/"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-05",
+      "category": "経済",
+      "title": "欧州の銀行でネットサービス制限が相次ぐ イタリアでは4日まで停止",
+      "summary": "サイバー攻撃の急増を受け、この2週間で欧州6カ国の少なくとも18行がオンラインサービスを制限した。イタリアでは200行以上にシステムを提供するCSEが、日本時間1日未明から4日まで保守のためサービスを止めている。CSEはクリスマスの攻撃にAIが使われたと説明するが、各国の事案のつながりは確認されていない。共通の委託先が止まると多くの銀行に影響が及ぶ弱点が表れた。",
+      "importance": 3,
+      "pick": true,
+      "sources": [
+        {
+          "name": "The Record",
+          "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
+        },
+        {
+          "name": "Newsweek",
+          "url": "https://www.newsweek.com/italian-banks-face-four-day-online-service-shutdown-amid-cyberattack-fears-12905139"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-06",
+      "category": "AI",
+      "title": "米ニューヨーク州の最先端AI規制が元日に施行 重大事故は72時間以内に報告",
+      "summary": "ニューヨーク州で、最先端AIの開発企業に安全対策を求めるRAISE法が1日に施行された。重大な安全上の問題は72時間以内に州へ報告する義務があり、違反への制裁金は最大300万ドル。年間売上高5億ドル以上の大手には、より重い義務が課される。イリノイ州やコロラド州などでもAI関連の新法が始まり、州が主導する形でルール作りが進んでいる。",
+      "importance": 2,
+      "pick": false,
+      "sources": [
+        {
+          "name": "Newsweek",
+          "url": "https://www.newsweek.com/list-of-major-new-ai-laws-going-into-effect-in-2027-12905352"
+        },
+        {
+          "name": "Davis Wright Tremaine",
+          "url": "https://www.dwt.com/blogs/artificial-intelligence-law-advisor/2026/04/ny-overhauls-frontier-ai-transparency-law"
+        }
+      ]
+    }
+  ]
+}
