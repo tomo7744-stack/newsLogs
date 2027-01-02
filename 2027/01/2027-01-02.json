@@ -1,0 +1,119 @@
+{
+  "date": "2027-01-02",
+  "edition": "evening",
+  "collected_at": "2027-01-02T19:52:42+09:00",
+  "items": [
+    {
+      "id": "2027-01-02-01",
+      "category": "海外",
+      "title": "米国とイスラエルがイラン攻撃を再開 最高指導者も標的に、イランは湾岸諸国へ反撃",
+      "summary": "米国とイスラエルがイラン各地への大規模な攻撃を再開した。イスラエル軍は最高指導者モジタバ・ハメネイ師を狙ったと認めたが、安否は分かっていない。イラン側では少なくとも37人が死亡したと報じられ、イランはイスラエルや湾岸諸国に反撃した。トランプ大統領は長期化を示唆しており、高市首相は国際法の尊重と早期の沈静化を求めた。",
+      "importance": 3,
+      "pick": true,
+      "sources": [
+        {
+          "name": "ABC News（豪）",
+          "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+        },
+        {
+          "name": "ロイター（ニューズウィーク日本版）",
+          "url": "https://www.newsweekjapan.jp/articles/-/344850"
+        },
+        {
+          "name": "時事通信",
+          "url": "https://www.jiji.com/jc/article?k=2027010200358&g=pol&m=rss"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-02",
+      "category": "経済",
+      "title": "イラン、湾岸でのタンカー接岸を禁止と警告 カタールは主要港の操業を停止",
+      "summary": "イラン革命防衛隊は、日本時間2日午後10時半以降、ペルシャ湾とオマーン湾の石油ターミナルへのタンカー接岸を禁じ、従わない施設は攻撃対象とみなすと警告した。カタールの国営エネルギー会社は港の操業を全面停止し、全船舶に退去を求めた。ホルムズ海峡の石油輸送は戦争前の約3分の2まで戻っていたが、再び滞れば燃料価格や物価を押し上げるおそれがある。",
+      "importance": 3,
+      "pick": false,
+      "sources": [
+        {
+          "name": "The National",
+          "url": "https://www.thenationalnews.com/business/energy/2027/01/02/iran-says-it-will-ban-oil-tankers-from-docking-at-arabian-gulf-and-gulf-of-oman-terminals/"
+        },
+        {
+          "name": "The Week",
+          "url": "https://www.theweek.in/news/middle-east/2027/01/02/irgc-issues-oil-tanker-ultimatum-what-happens-after-5-pm.html"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-03",
+      "category": "国内",
+      "title": "北海道の暴風雪でJR400本以上が運休、約6万人に影響 稚内は積雪56センチ",
+      "summary": "強い冬型の気圧配置が続き、JR北海道は2日、特急など400本以上を運休した。Uターン客ら約6万人に影響する見通しだ。稚内市では積雪が56センチ、最大瞬間風速が31.5メートルに達し、国道40号などが通行止めになった。日本海側では3日夕方までにさらに多い所で50センチの雪が予想され、帰省からの移動は引き続き注意が必要だ。",
+      "importance": 3,
+      "pick": false,
+      "sources": [
+        {
+          "name": "TBS NEWS DIG（Yahoo!ニュース）",
+          "url": "https://news.yahoo.co.jp/articles/d0f084b154adca0da2fa2d2f33f996f169f725ea"
+        },
+        {
+          "name": "STVニュース北海道（Yahoo!ニュース）",
+          "url": "https://news.yahoo.co.jp/articles/8ad8d64d87142f7c624611e7aeb52d81a14089a6"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-04",
+      "category": "海外",
+      "title": "ウクライナとロシアの新年停戦が終了 双方が数千件の違反を主張",
+      "summary": "米国が仲介した48時間の停戦が、日本時間2日朝に期限を迎えた。双方が相手側の違反は数千件に上ると非難し、ロシアは停戦終了に合わせて、黒海でウクライナ軍向けの貨物を積んだ船を攻撃したと発表した。正教会のクリスマスに合わせた6〜8日の停戦が次に予定されている。短い停戦を重ねて本格的な和平協議につなげられるかが焦点だ。",
+      "importance": 2,
+      "pick": false,
+      "sources": [
+        {
+          "name": "RTE",
+          "url": "https://www.rte.ie/news/world/2027/0102/1604487-ukraine-russia/"
+        },
+        {
+          "name": "The Journal",
+          "url": "https://www.thejournal.ie/new-year-truce-ukraine-russia-ends-strikes-kyiv-7272626-Jan2027/"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-05",
+      "category": "国内",
+      "title": "箱根駅伝の往路は早稲田大が19年ぶり優勝 青学大は5位で復路へ",
+      "summary": "第103回箱根駅伝の往路で、早稲田大が5時間29分30秒で優勝した。往路優勝は19年ぶり14度目で、5区の工藤選手が4位から逆転した。2位は1分15秒差の中央大、3位は国学院大。今季限りで退任する原監督のもと4連覇を狙う青山学院大は、2分39秒差の5位につけた。早大は3日の復路に16年ぶりの総合優勝と大学駅伝3冠をかける。",
+      "importance": 2,
+      "pick": false,
+      "sources": [
+        {
+          "name": "中日新聞",
+          "url": "https://www.chunichi.co.jp/article/1360865"
+        },
+        {
+          "name": "スポーツナビ",
+          "url": "https://sports.yahoo.co.jp/column/detail/2027010200003-spnavi"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-06",
+      "category": "AI",
+      "title": "Anthropic、Claudeのチャット題名などを外部業者に誤送信と謝罪",
+      "summary": "Anthropicは、Claudeのチャットやプロジェクトの題名を不正検知業者のSiftに誤って送っていたと公表し、謝罪した。発表は米国時間の大みそか深夜で、日本時間2日にかけて報道が広がった。対象はウェブ版とデスクトップ版の2024年6月から2026年12月までで、一部では位置情報も含まれた。会話の全文は送っていないとするが、題名に入力文がそのまま入る場合がある。影響人数は明らかにしておらず、AIに預けた情報の扱いが改めて問われる。",
+      "importance": 2,
+      "pick": false,
+      "sources": [
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/"
+        },
+        {
+          "name": "Gizmodo",
+          "url": "https://gizmodo.com/anthropic-apologizes-for-another-privacy-mishap-while-everyones-celebrating-the-new-year-2000859371"
+        }
+      ]
+    }
+  ]
+}
